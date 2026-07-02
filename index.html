@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The personal website of Galina, hosted on GitHub Pages.">
+    <title>Galina</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Site header">
+      <a class="brand" href="#top" aria-label="Galina home">Galina</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Introduction">
+        <img class="hero-image" src="assets/hero.png" alt="">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Personal site</p>
+          <h1>Galina</h1>
+          <p class="hero-copy">
+            A thoughtful home for projects, writing, experiments, and the work
+            that deserves a place of its own.
+          </p>
+          <div class="hero-actions" aria-label="Primary links">
+            <a class="button primary" href="#work">View work</a>
+            <a class="button secondary" href="https://github.com/zverevaga-boop">GitHub</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro band" aria-labelledby="intro-title">
+        <div>
+          <p class="section-kicker">What lives here</p>
+          <h2 id="intro-title">A quiet, useful corner of the internet.</h2>
+        </div>
+        <p>
+          This site is ready for a short bio, featured projects, links, and any
+          notes Galina wants to make public. Replace the placeholder text as the
+          real story takes shape.
+        </p>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="section-kicker">Selected work</p>
+          <h2 id="work-title">Projects</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="project-meta">Project</p>
+            <h3>Featured repository</h3>
+            <p>
+              Add a favorite GitHub project here with a short description of
+              what it does and why it matters.
+            </p>
+            <a href="https://github.com/zverevaga-boop">Open on GitHub</a>
+          </article>
+          <article class="project-card">
+            <p class="project-meta">Writing</p>
+            <h3>Notes and ideas</h3>
+            <p>
+              Use this space for essays, research notes, tutorials, or anything
+              that shows how you think.
+            </p>
+            <a href="#contact">Start a conversation</a>
+          </article>
+          <article class="project-card">
+            <p class="project-meta">Experiment</p>
+            <h3>Current focus</h3>
+            <p>
+              Highlight what you are learning, building, or exploring right now.
+              A site can change as quickly as you do.
+            </p>
+            <a href="#about">Read more</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="about band" id="about" aria-labelledby="about-title">
+        <div class="about-copy">
+          <p class="section-kicker">About</p>
+          <h2 id="about-title">Hi, I'm Galina.</h2>
+          <p>
+            This is a starter bio. Replace it with a few sentences about your
+            background, interests, craft, or the kind of work you want people to
+            associate with you.
+          </p>
+        </div>
+        <ul class="quick-list" aria-label="Highlights">
+          <li>GitHub Pages ready</li>
+          <li>Simple to edit</li>
+          <li>Mobile friendly</li>
+        </ul>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <p class="section-kicker">Contact</p>
+        <h2 id="contact-title">Find me online.</h2>
+        <div class="contact-links">
+          <a href="https://github.com/zverevaga-boop">GitHub</a>
+          <a href="mailto:hello@example.com">Email</a>
+          <a href="https://www.linkedin.com/">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year">2026</span> Galina. Built with GitHub Pages.</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
